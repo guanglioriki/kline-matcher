@@ -1,0 +1,46 @@
+{
+  "synthetic_control": true,
+  "success": true,
+  "status": 0,
+  "code": 0,
+  "data": {
+    "code": 0,
+    "status": 0,
+    "data": {
+      "protocolType": "SEARCH_DATA",
+      "tableTruncated": false,
+      "searchDataResultDTO": {
+        "dataTableDTOList": [
+          {
+            "code": "688981.SH",
+            "indicatorLimited": false,
+            "excelTimeTruncate": false,
+            "fieldSet": [],
+            "rawTable": {
+              "headName": [
+                "2026-10-19"
+              ],
+              "synthetic_metric": [
+                1
+              ]
+            }
+          },
+          {
+            "code": "002913.SZ",
+            "indicatorLimited": false,
+            "excelTimeTruncate": false,
+            "fieldSet": [],
+            "rawTable": {
+              "headName": [
+                "2026-10-19"
+              ],
+              "synthetic_metric": [
+                1
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

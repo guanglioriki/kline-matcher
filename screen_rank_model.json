@@ -1,0 +1,11 @@
+{
+  "method": "ohlc60_early_close6_v12",
+  "minimum_similarity": 98,
+  "weights": {"similarity": 60, "hit": 5, "speed": 5, "rise": 5, "gain": 10, "early": 15},
+  "goal": {"sessions": 20, "net_return": 0.06, "side_cost": 0.001, "first_sell_day": 2, "price_tick": 0.01, "path_weight": 0.6, "candle_weight": 0.4, "early_close_return": 0.06},
+  "match": {"embedding": "ohlc60_centered_unit", "k": 20, "similarity_reference": 2.0},
+  "outcome": "Next open is day 1. Check the rounded net 6% sale price on days 2 through 20. Count blocked buys and non-hits as zero.",
+  "index": "Require a day-2 majority of all 20 matches. Rank day-2 qualifiers first. Only the remainder can qualify separately on day 3. Each group requires a majority up with at least two thirds of its rises reaching 3%. Early points use all 20 matches. First close at +6% from the day-1 open earns full weight on day 2 or half on day 3.",
+  "holding": "Use the same gain rule on each day 2 through 5 and require a positive mean over all 20 cases. Holding selection never changes eligibility or ranking.",
+  "gain_floor": {"minimum_pct": 3, "fraction_of_rises": 0.6666666666666666}
+}

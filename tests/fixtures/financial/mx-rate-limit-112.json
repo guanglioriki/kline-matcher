@@ -1,0 +1,8 @@
+{
+  "synthetic_control": true,
+  "success": false,
+  "status": 1,
+  "code": 112,
+  "message": "synthetic frequency limit",
+  "data": null
+}
